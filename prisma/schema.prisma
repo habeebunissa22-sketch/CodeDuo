@@ -1,0 +1,46 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String?
+  passwordHash String?
+  createdAt    DateTime @default(now())
+  sessions     Session[]
+  progress     Progress[]
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id])
+  token        String   @unique
+  createdAt    DateTime @default(now())
+  expiresAt    DateTime
+}
+
+model Progress {
+  id           String   @id @default(cuid())
+  userId       String
+  user         User     @relation(fields: [userId], references: [id])
+  module       String
+  action       String
+  details      String?
+  createdAt    DateTime @default(now())
+}
+
+model CoachingSession {
+  id           String   @id @default(cuid())
+  userId       String?
+  profile      String
+  goal         String
+  response     String
+  createdAt    DateTime @default(now())
+}

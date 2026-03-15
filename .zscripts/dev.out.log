@@ -1,0 +1,1132 @@
+==========================================
+[2026-03-15 04:46:20] Starting: bun install
+==========================================
+[BUN] Installing dependencies...
+[0.33ms] ".env"
+bun install v1.3.10 (30e609e0)
+
++ @tailwindcss/postcss@4.1.18
++ @types/react@19.2.8
++ @types/react-dom@19.2.3
++ bun-types@1.3.6
++ eslint@9.39.2
++ eslint-config-next@16.1.3
++ tailwindcss@4.1.18
++ tw-animate-css@1.4.0
++ typescript@5.9.3
++ @dnd-kit/core@6.3.1
++ @dnd-kit/sortable@10.0.0
++ @dnd-kit/utilities@3.2.2
++ @hookform/resolvers@5.2.2
++ @mdxeditor/editor@3.52.3
++ @prisma/client@6.19.2
++ @radix-ui/react-accordion@1.2.12
++ @radix-ui/react-alert-dialog@1.1.15
++ @radix-ui/react-aspect-ratio@1.1.8
++ @radix-ui/react-avatar@1.1.11
++ @radix-ui/react-checkbox@1.3.3
++ @radix-ui/react-collapsible@1.1.12
++ @radix-ui/react-context-menu@2.2.16
++ @radix-ui/react-dialog@1.1.15
++ @radix-ui/react-dropdown-menu@2.1.16
++ @radix-ui/react-hover-card@1.1.15
++ @radix-ui/react-label@2.1.8
++ @radix-ui/react-menubar@1.1.16
++ @radix-ui/react-navigation-menu@1.2.14
++ @radix-ui/react-popover@1.1.15
++ @radix-ui/react-progress@1.1.8
++ @radix-ui/react-radio-group@1.3.8
++ @radix-ui/react-scroll-area@1.2.10
++ @radix-ui/react-select@2.2.6
++ @radix-ui/react-separator@1.1.8
++ @radix-ui/react-slider@1.3.6
++ @radix-ui/react-slot@1.2.4
++ @radix-ui/react-switch@1.2.6
++ @radix-ui/react-tabs@1.1.13
++ @radix-ui/react-toast@1.2.15
++ @radix-ui/react-toggle@1.1.10
++ @radix-ui/react-toggle-group@1.1.11
++ @radix-ui/react-tooltip@1.2.8
++ @reactuses/core@6.1.9
++ @tanstack/react-query@5.90.19
++ @tanstack/react-table@8.21.3
++ class-variance-authority@0.7.1
++ clsx@2.1.1
++ cmdk@1.1.1
++ date-fns@4.1.0
++ embla-carousel-react@8.6.0
++ framer-motion@12.26.2
++ input-otp@1.4.2
++ lucide-react@0.525.0
++ next@16.1.3
++ next-auth@4.24.13
++ next-intl@4.7.0
++ next-themes@0.4.6
++ prisma@6.19.2
++ react@19.2.3
++ react-day-picker@9.13.0
++ react-dom@19.2.3
++ react-hook-form@7.71.1
++ react-markdown@10.1.0
++ react-resizable-panels@3.0.6
++ react-syntax-highlighter@15.6.6
++ recharts@2.15.4
++ sharp@0.34.5
++ sonner@2.0.7
++ tailwind-merge@3.4.0
++ tailwindcss-animate@1.0.7
++ uuid@11.1.0
++ vaul@1.1.2
++ z-ai-web-dev-sdk@0.0.17
++ zod@4.3.5
++ zustand@5.0.10
+
+827 packages installed [11.69s]
+==========================================
+[2026-03-15 04:46:32] Completed: bun install
+[LOG] Step: bun install | Duration: 12s
+==========================================
+
+==========================================
+[2026-03-15 04:46:32] Starting: bun run db:push
+==========================================
+[BUN] Setting up database...
+$ prisma db push
+Environment variables loaded from .env
+Prisma schema loaded from prisma/schema.prisma
+Datasource "db": SQLite database "custom.db" at "file:/home/z/my-project/db/custom.db"
+
+SQLite database custom.db created at file:/home/z/my-project/db/custom.db
+
+🚀  Your database is now in sync with your Prisma schema. Done in 17ms
+
+Running generate... (Use --skip-generate to skip the generators)
+[2K[1A[2K[GRunning generate... - Prisma Client
+[2K[1A[2K[G✔ Generated Prisma Client (v6.19.2) to ./node_modules/@prisma/client in 66ms
+┌─────────────────────────────────────────────────────────┐
+│  Update available 6.19.2 -> 7.5.0                       │
+│                                                         │
+│  This is a major update - please follow the guide at    │
+│  https://pris.ly/d/major-version-upgrade                │
+│                                                         │
+│  Run the following to update                            │
+│    npm i --save-dev prisma@latest                       │
+│    npm i @prisma/client@latest                          │
+└─────────────────────────────────────────────────────────┘
+
+==========================================
+[2026-03-15 04:46:33] Completed: bun run db:push
+[LOG] Step: bun run db:push | Duration: 1s
+==========================================
+
+==========================================
+[2026-03-15 04:46:33] Starting: Starting Next.js dev server
+==========================================
+[BUN] Starting development server...
+==========================================
+$ next dev -p 3000 2>&1 | tee dev.log
+[2026-03-15 04:46:33] Completed: Starting Next.js dev server
+[LOG] Step: Starting Next.js dev server | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-15 04:46:33] Starting: Waiting for Next.js dev server
+==========================================
+Waiting for Next.js dev server to be ready on localhost:3000...
+Attempt 1/60: Next.js dev server not ready yet, waiting...
+▲ Next.js 16.1.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://21.0.12.69:3000
+- Environments: .env
+
+✓ Starting...
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+  We detected TypeScript in your project and reconfigured your tsconfig.json file for you.
+  The following suggested values were added to your tsconfig.json. These values can be changed to fit your project's needs:
+
+  	- include was updated to add '.next/dev/types/**/*.ts'
+
+  The following mandatory changes were made to your tsconfig.json:
+
+  	- jsx was set to react-jsx (next.js uses the React automatic runtime)
+
+✓ Ready in 924ms
+ GET / 200 in 2.9s (compile: 2.8s, render: 186ms)
+Next.js dev server is ready!
+==========================================
+[2026-03-15 04:46:38] Completed: Waiting for Next.js dev server
+[LOG] Step: Waiting for Next.js dev server | Duration: 5s
+==========================================
+
+==========================================
+[2026-03-15 04:46:38] Starting: Health check
+==========================================
+ GET / 200 in 2.0s (compile: 1960ms, render: 72ms)
+[BUN] Performing health check...
+ GET / 200 in 54ms (compile: 3ms, render: 52ms)
+[BUN] Health check passed
+==========================================
+[2026-03-15 04:46:38] Completed: Health check
+[LOG] Step: Health check | Duration: 0s
+==========================================
+
+==========================================
+[2026-03-15 04:46:38] Starting: Starting mini-services
+==========================================
+Found mini-services directory, scanning for sub-services...
+Mini-services startup completed. Started 0 service(s).
+==========================================
+[2026-03-15 04:46:38] Completed: Starting mini-services
+[LOG] Step: Starting mini-services | Duration: 0s
+==========================================
+
+Next.js dev server is running in background (PID: 325).
+Use 'kill 325' to stop it.
+  Reload env: .env
+ GET / 200 in 57ms (compile: 33ms, render: 24ms)
+ GET / 200 in 80ms (compile: 13ms, render: 67ms)
+ GET / 200 in 35ms (compile: 2ms, render: 33ms)
+ GET / 200 in 27ms (compile: 2ms, render: 25ms)
+ GET / 200 in 29ms (compile: 2ms, render: 26ms)
+ GET / 200 in 27ms (compile: 2ms, render: 24ms)
+ GET / 200 in 36ms (compile: 3ms, render: 33ms)
+ GET / 200 in 32ms (compile: 5ms, render: 27ms)
+ GET / 200 in 32ms (compile: 5ms, render: 27ms)
+ GET / 200 in 27ms (compile: 3ms, render: 25ms)
+ GET / 200 in 37ms (compile: 3ms, render: 34ms)
+ GET / 200 in 104ms (compile: 49ms, render: 55ms)
+ GET / 200 in 19ms (compile: 1960µs, render: 17ms)
+ GET / 200 in 15ms (compile: 1898µs, render: 13ms)
+ GET / 200 in 19ms (compile: 2ms, render: 17ms)
+ GET / 200 in 18ms (compile: 3ms, render: 16ms)
+ GET / 200 in 14ms (compile: 2ms, render: 12ms)
+ GET / 200 in 16ms (compile: 2ms, render: 13ms)
+ GET / 200 in 15ms (compile: 3ms, render: 11ms)
+ GET / 200 in 14ms (compile: 1794µs, render: 12ms)
+ GET / 200 in 15ms (compile: 3ms, render: 12ms)
+ GET / 200 in 48ms (compile: 1914µs, render: 46ms)
+ GET / 200 in 14ms (compile: 1811µs, render: 12ms)
+ GET / 200 in 19ms (compile: 2ms, render: 17ms)
+ GET / 200 in 18ms (compile: 3ms, render: 15ms)
+ GET / 200 in 16ms (compile: 2ms, render: 14ms)
+ GET / 200 in 17ms (compile: 3ms, render: 14ms)
+ GET / 200 in 14ms (compile: 1840µs, render: 13ms)
+ GET / 200 in 15ms (compile: 2ms, render: 13ms)
+ GET / 200 in 19ms (compile: 3ms, render: 16ms)
+ GET / 200 in 19ms (compile: 3ms, render: 16ms)
+ GET / 200 in 15ms (compile: 2ms, render: 13ms)
+ GET / 200 in 17ms (compile: 2ms, render: 14ms)
+ GET / 200 in 12ms (compile: 1883µs, render: 10ms)
+ GET / 200 in 14ms (compile: 1652µs, render: 12ms)
+ GET / 200 in 13ms (compile: 1809µs, render: 11ms)
+ GET / 200 in 15ms (compile: 1450µs, render: 14ms)
+ GET / 200 in 20ms (compile: 3ms, render: 17ms)
+ GET / 200 in 16ms (compile: 1986µs, render: 14ms)
+ GET / 200 in 12ms (compile: 1702µs, render: 10ms)
+ GET / 200 in 11ms (compile: 1437µs, render: 10ms)
+ GET / 200 in 11ms (compile: 1370µs, render: 9ms)
+ GET / 200 in 14ms (compile: 1826µs, render: 12ms)
+ GET / 200 in 11ms (compile: 1598µs, render: 10ms)
+ GET / 200 in 16ms (compile: 1524µs, render: 15ms)
+ GET / 200 in 19ms (compile: 2ms, render: 17ms)
+ GET / 200 in 13ms (compile: 1568µs, render: 11ms)
+ GET / 200 in 13ms (compile: 1960µs, render: 11ms)
+ GET / 200 in 17ms (compile: 1716µs, render: 15ms)
+ GET / 200 in 12ms (compile: 1816µs, render: 11ms)
+ GET / 200 in 12ms (compile: 1631µs, render: 11ms)
+ GET / 200 in 13ms (compile: 1570µs, render: 11ms)
+ GET / 200 in 15ms (compile: 1554µs, render: 14ms)
+ GET / 200 in 17ms (compile: 2ms, render: 15ms)
+ GET / 200 in 17ms (compile: 1986µs, render: 15ms)
+ GET / 200 in 20ms (compile: 2ms, render: 18ms)
+ GET / 200 in 12ms (compile: 1520µs, render: 10ms)
+ GET / 200 in 12ms (compile: 1619µs, render: 10ms)
+ GET / 200 in 13ms (compile: 1438µs, render: 11ms)
+ GET / 200 in 16ms (compile: 2ms, render: 14ms)
+ GET / 200 in 18ms (compile: 2ms, render: 16ms)
+ GET / 200 in 20ms (compile: 2ms, render: 18ms)
+ GET / 200 in 13ms (compile: 1862µs, render: 11ms)
+ GET / 200 in 13ms (compile: 1871µs, render: 11ms)
+ GET / 200 in 14ms (compile: 2ms, render: 11ms)
+ GET / 200 in 32ms (compile: 4ms, render: 28ms)
+ GET / 200 in 15ms (compile: 1722µs, render: 13ms)
+ GET / 200 in 11ms (compile: 1556µs, render: 9ms)
+ GET / 200 in 12ms (compile: 3ms, render: 9ms)
+ GET / 200 in 11ms (compile: 1583µs, render: 10ms)
+ GET / 200 in 10ms (compile: 1264µs, render: 9ms)
+✓ Compiled in 161ms
+✓ Compiled in 159ms
+ GET / 200 in 87ms (compile: 3ms, render: 84ms)
+✓ Compiled in 168ms
+ GET / 200 in 32ms (compile: 2ms, render: 30ms)
+✓ Compiled in 206ms
+✓ Compiled in 1445ms
+ GET / 200 in 80ms (compile: 53ms, render: 28ms)
+ GET / 200 in 181ms (compile: 5ms, render: 177ms)
+ GET / 200 in 53ms (compile: 5ms, render: 48ms)
+ POST /api/agent 200 in 21.7s (compile: 274ms, render: 21.4s)
+ GET / 200 in 43ms (compile: 3ms, render: 40ms)
+ GET /api/market?action=indices 200 in 1151ms (compile: 98ms, render: 1053ms)
+ GET /api/market?action=indices 200 in 539ms (compile: 1944µs, render: 537ms)
+Market API error: Error: Yahoo Finance API error: 500
+    at fetchFromYahooFinance (src/app/api/market/route.ts:12:11)
+    at async GET (src/app/api/market/route.ts:29:23)
+  10 |   const response = await fetch(`http://localhost:${YAHOO_FINANCE_PORT}${endpoint}`);
+  11 |   if (!response.ok) {
+> 12 |     throw new Error(`Yahoo Finance API error: ${response.status}`);
+     |           ^
+  13 |   }
+  14 |   return response.json();
+  15 | }
+ GET /api/market?action=quote&symbol=INFY.NS 500 in 475ms (compile: 1733µs, render: 473ms)
+⚠ Cross origin request detected from preview-chat-4dcfeb60-da27-4772-aec5-f3c7bf6df07b.space.z.ai to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET / 200 in 52ms (compile: 4ms, render: 48ms)
+ GET / 200 in 48ms (compile: 4ms, render: 44ms)
+ GET /api/schemes 200 in 118ms (compile: 112ms, render: 6ms)
+ GET /api/events 200 in 95ms (compile: 90ms, render: 5ms)
+ GET /api/market?action=indices 200 in 12.2s (compile: 1940µs, render: 12.2s)
+ GET /api/market?action=indices 200 in 549ms (compile: 4ms, render: 545ms)
+ GET / 200 in 42ms (compile: 4ms, render: 38ms)
+ GET / 200 in 76ms (compile: 11ms, render: 65ms)
+ POST /api/agent 200 in 24.5s (compile: 1798µs, render: 24.5s)
+  Reload env: .env
+ GET / 200 in 83ms (compile: 58ms, render: 25ms)
+✓ Compiled in 262ms
+ GET / 200 in 258ms (compile: 73ms, render: 185ms)
+ GET / 200 in 55ms (compile: 4ms, render: 52ms)
+✓ Compiled in 166ms
+ GET / 200 in 235ms (compile: 60ms, render: 175ms)
+ GET / 200 in 42ms (compile: 2ms, render: 39ms)
+Error fetching NIFTY 50: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching SENSEX: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching NIFTY BANK: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching NIFTY IT: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+ GET /api/market?action=indices 200 in 928ms (compile: 596ms, render: 332ms)
+Error fetching quote for RELIANCE.NS: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getStockQuote (src/services/yahoo-finance.ts:50:38)
+    at GET (src/app/api/market/route.ts:20:42)
+  48 |
+  49 |   try {
+> 50 |     const quote = await yahooFinance.quote(symbol);
+     |                                      ^
+  51 |     
+  52 |     if (!quote) {
+  53 |       throw new Error(`Symbol ${symbol} not found`);
+Market API error: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getStockQuote (src/services/yahoo-finance.ts:50:38)
+    at GET (src/app/api/market/route.ts:20:42)
+  48 |
+  49 |   try {
+> 50 |     const quote = await yahooFinance.quote(symbol);
+     |                                      ^
+  51 |     
+  52 |     if (!quote) {
+  53 |       throw new Error(`Symbol ${symbol} not found`);
+ GET /api/market?action=quote&symbol=RELIANCE.NS 500 in 146ms (compile: 3ms, render: 143ms)
+ GET / 200 in 39ms (compile: 3ms, render: 37ms)
+Error fetching NIFTY 50: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching SENSEX: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching NIFTY BANK: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching NIFTY IT: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+ GET /api/market?action=indices 200 in 235ms (compile: 3ms, render: 232ms)
+Error fetching NIFTY 50: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching SENSEX: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching NIFTY BANK: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+Error fetching NIFTY IT: Error: Call `const yahooFinance = new YahooFinance()` first.  Upgrading from v2?  See https://github.com/gadicc/yahoo-finance2/blob/dev/docs/UPGRADING.md.
+    at getMarketIndices (src/services/yahoo-finance.ts:124:40)
+    at GET (src/app/api/market/route.ts:31:47)
+  122 |   for (const index of indices) {
+  123 |     try {
+> 124 |       const quote = await yahooFinance.quote(index.symbol);
+      |                                        ^
+  125 |       
+  126 |       const currentPrice = quote.regularMarketPrice || 0;
+  127 |       const previousClose = quote.regularMarketPreviousClose || currentPrice;
+ GET /api/market?action=indices 200 in 199ms (compile: 1825µs, render: 197ms)
+ GET / 200 in 41ms (compile: 4ms, render: 37ms)
+Please consider completing the survey at https://bit.ly/yahoo-finance-api-feedback if you haven't already; for more info see https://github.com/gadicc/yahoo-finance2/issues/764#issuecomment-2056623851.  This will only be shown once, but you can suppress this message in future with `new YahooFinance({ suppressNotices: ['yahooSurvey'] })`.
+ GET /api/market?action=quote&symbol=RELIANCE.NS 200 in 507ms (compile: 100ms, render: 407ms)
+ POST /api/agent 200 in 12.4s (compile: 172ms, render: 12.2s)
+ GET /api/market?action=indices 200 in 211ms (compile: 1745µs, render: 209ms)
+ GET / 200 in 44ms (compile: 2ms, render: 42ms)
+ GET / 200 in 40ms (compile: 2ms, render: 37ms)
+ GET /api/market?action=indices 200 in 213ms (compile: 3ms, render: 210ms)
+ GET /api/market?action=indices 200 in 33ms (compile: 1547µs, render: 31ms)
+ GET / 200 in 39ms (compile: 2ms, render: 37ms)
+ GET / 200 in 66ms (compile: 2ms, render: 63ms)
+ GET / 200 in 49ms (compile: 2ms, render: 46ms)
+ GET / 200 in 86ms (compile: 5ms, render: 81ms)
+Agent API error: SyntaxError: Expected ',' or '}' after property value in JSON at position 18 (line 1 column 19)
+    at JSON.parse (<anonymous>)
+    at WealthCoachAgent.execute (src/agents/base.ts:53:29)
+    at async orchestrate (src/agents/orchestrator.ts:108:23)
+    at async POST (src/app/api/agent/route.ts:29:20)
+  51 |         // Execute each tool call
+  52 |         for (const toolCall of result.tool_calls) {
+> 53 |           const args = JSON.parse(toolCall.function.arguments);
+     |                             ^
+  54 |           const toolResult = await executeToolCall(toolCall.function.name, args);
+  55 |           
+  56 |           toolCalls.push({
+ POST /api/agent 500 in 16.8s (compile: 3ms, render: 16.8s)
+ GET / 200 in 39ms (compile: 2ms, render: 36ms)
+ GET /api/market?action=indices 200 in 617ms (compile: 96ms, render: 521ms)
+ GET / 200 in 48ms (compile: 3ms, render: 46ms)
+ POST /api/agent 200 in 4.0s (compile: 82ms, render: 3.9s)
+ GET / 200 in 56ms (compile: 4ms, render: 52ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`CoachingSession`.`id` FROM `main`.`CoachingSession` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Progress`.`id`, `main`.`Progress`.`userId`, `main`.`Progress`.`module`, `main`.`Progress`.`action`, `main`.`Progress`.`details`, `main`.`Progress`.`createdAt` FROM `main`.`Progress` WHERE 1=1 ORDER BY `main`.`Progress`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(`main`.`Progress`.`id`) AS `_count$id`, `main`.`Progress`.`module` FROM `main`.`Progress` WHERE 1=1 GROUP BY `main`.`Progress`.`module` LIMIT ? OFFSET ?
+ GET /api/progress 200 in 174ms (compile: 142ms, render: 32ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`CoachingSession`.`id` FROM `main`.`CoachingSession` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Progress`.`id`, `main`.`Progress`.`userId`, `main`.`Progress`.`module`, `main`.`Progress`.`action`, `main`.`Progress`.`details`, `main`.`Progress`.`createdAt` FROM `main`.`Progress` WHERE 1=1 ORDER BY `main`.`Progress`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(`main`.`Progress`.`id`) AS `_count$id`, `main`.`Progress`.`module` FROM `main`.`Progress` WHERE 1=1 GROUP BY `main`.`Progress`.`module` LIMIT ? OFFSET ?
+ GET /api/progress 200 in 8ms (compile: 1691µs, render: 6ms)
+ GET /api/events? 200 in 27ms (compile: 23ms, render: 4ms)
+ GET /api/events? 200 in 5ms (compile: 1647µs, render: 3ms)
+ POST /api/agent 200 in 30.1s (compile: 61ms, render: 30.0s)
+ GET /api/market?action=quote&symbol=TCS.NS 200 in 70ms (compile: 2ms, render: 68ms)
+ POST /api/agent 200 in 40s (compile: 2ms, render: 40s)
+ GET / 200 in 100ms (compile: 6ms, render: 95ms)
+ GET / 200 in 40ms (compile: 2ms, render: 38ms)
+ GET /api/market?action=indices 200 in 208ms (compile: 1978µs, render: 206ms)
+ GET /api/market?action=indices 200 in 32ms (compile: 1614µs, render: 31ms)
+ GET /api/schemes? 200 in 23ms (compile: 19ms, render: 4ms)
+ GET /api/schemes? 200 in 9ms (compile: 4ms, render: 4ms)
+ GET /api/events? 200 in 6ms (compile: 1677µs, render: 5ms)
+ GET /api/events? 200 in 6ms (compile: 1863µs, render: 4ms)
+✓ Compiled in 223ms
+  Reload env: .env
+ GET / 200 in 82ms (compile: 52ms, render: 31ms)
+ GET / 200 in 22ms (compile: 3ms, render: 19ms)
+✓ Compiled in 170ms
+Scraping Unstop for events...
+Scraping Luma for events...
+Scraping Meetup for events...
+Searching for general student events...
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeMeetup (src/services/event-scraper.ts:246:27)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:17:18)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Error scraping Meetup: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeMeetup (src/services/event-scraper.ts:246:27)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:17:18)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:287:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:17:18)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Error scraping student events: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:287:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:17:18)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Returning cached events
+ GET /api/events 200 in 4.1s (compile: 76ms, render: 4.0s)
+ GET / 200 in 258ms (compile: 63ms, render: 195ms)
+ GET / 200 in 87ms (compile: 50ms, render: 37ms)
+ GET / 200 in 12ms (compile: 1999µs, render: 10ms)
+ GET / 200 in 12ms (compile: 2ms, render: 10ms)
+ GET / 200 in 13ms (compile: 3ms, render: 11ms)
+ GET / 200 in 13ms (compile: 3ms, render: 10ms)
+ GET / 200 in 12ms (compile: 1873µs, render: 10ms)
+ GET / 200 in 12ms (compile: 1794µs, render: 10ms)
+ GET / 200 in 13ms (compile: 1824µs, render: 11ms)
+ GET / 200 in 13ms (compile: 2ms, render: 11ms)
+ GET / 200 in 13ms (compile: 2ms, render: 11ms)
+ GET / 200 in 13ms (compile: 1827µs, render: 11ms)
+ GET / 200 in 14ms (compile: 4ms, render: 10ms)
+ GET / 200 in 12ms (compile: 1756µs, render: 11ms)
+ GET / 200 in 11ms (compile: 1930µs, render: 9ms)
+ GET / 200 in 11ms (compile: 1688µs, render: 10ms)
+ GET / 200 in 13ms (compile: 2ms, render: 10ms)
+ GET / 200 in 12ms (compile: 1838µs, render: 10ms)
+ GET / 200 in 17ms (compile: 3ms, render: 14ms)
+✓ Compiled in 191ms
+✓ Compiled in 131ms
+✓ Compiled in 160ms
+ GET /api/voice 200 in 128ms (compile: 120ms, render: 7ms)
+✓ Compiled in 255ms
+ GET / 200 in 207ms (compile: 45ms, render: 162ms)
+ GET / 200 in 49ms (compile: 2ms, render: 46ms)
+ POST /api/voice 200 in 1561ms (compile: 1727µs, render: 1559ms)
+ POST /api/voice 200 in 6.5s (compile: 3ms, render: 6.5s)
+ POST /api/voice 200 in 7.9s (compile: 1979µs, render: 7.9s)
+Scraping Unstop for events...
+Scraping Luma for events...
+Scraping Meetup for events...
+Searching for general student events...
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeLuma (src/services/event-scraper.ts:205:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:42:23)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Error scraping Luma: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeLuma (src/services/event-scraper.ts:205:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:42:23)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:287:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:42:23)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+Error scraping student events: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:42:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:287:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:341:69)
+    at async GET (src/app/api/events/route.ts:42:23)
+  40 |   private async searchWeb(query: string, num: number = 15) {
+  41 |     await this.initialize();
+> 42 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  43 |       query,
+  44 |       num,
+  45 |     });
+ GET /api/events?price=all&type=all&source=all 200 in 3.6s (compile: 53ms, render: 3.6s)
+Returning cached events
+ GET /api/events?price=all&type=all&source=all 200 in 7ms (compile: 2ms, render: 4ms)
+✓ Compiled in 231ms
+ GET / 200 in 270ms (compile: 54ms, render: 216ms)
+✓ Compiled in 243ms
+ GET / 200 in 263ms (compile: 60ms, render: 202ms)
+Scraping Unstop for future events (2025-2026)...
+Scraping Luma for future events (2025-2026)...
+Scraping Meetup for future events (2025-2026)...
+Searching for future student events (Hyderabad/Telangana focus)...
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:46:21)
+    at async EventScraper.scrapeMeetup (src/services/event-scraper.ts:366:27)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:482:69)
+    at async GET (src/app/api/events/route.ts:44:23)
+  44 |   private async searchWeb(query: string, num: number = 15) {
+  45 |     await this.initialize();
+> 46 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  47 |       query,
+  48 |       num,
+  49 |     });
+Error scraping Meetup: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:46:21)
+    at async EventScraper.scrapeMeetup (src/services/event-scraper.ts:366:27)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:482:69)
+    at async GET (src/app/api/events/route.ts:44:23)
+  44 |   private async searchWeb(query: string, num: number = 15) {
+  45 |     await this.initialize();
+> 46 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  47 |       query,
+  48 |       num,
+  49 |     });
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:46:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:417:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:482:69)
+    at async GET (src/app/api/events/route.ts:44:23)
+  44 |   private async searchWeb(query: string, num: number = 15) {
+  45 |     await this.initialize();
+> 46 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  47 |       query,
+  48 |       num,
+  49 |     });
+Error scraping student events: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:46:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:417:26)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:482:69)
+    at async GET (src/app/api/events/route.ts:44:23)
+  44 |   private async searchWeb(query: string, num: number = 15) {
+  45 |     await this.initialize();
+> 46 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  47 |       query,
+  48 |       num,
+  49 |     });
+ GET /api/events?price=all&type=all&source=all 200 in 7.9s (compile: 37ms, render: 7.9s)
+ GET / 200 in 89ms (compile: 5ms, render: 83ms)
+ GET /api/voice 200 in 7ms (compile: 2ms, render: 5ms)
+Returning cached future events
+ GET /api/events 200 in 6ms (compile: 1616µs, render: 4ms)
+ GET /api/market?action=indices 200 in 649ms (compile: 117ms, render: 532ms)
+ GET /api/market?action=indices 200 in 33ms (compile: 1893µs, render: 31ms)
+ GET /api/schemes? 200 in 23ms (compile: 19ms, render: 4ms)
+ GET /api/schemes? 200 in 5ms (compile: 1712µs, render: 4ms)
+Returning cached future events
+ GET /api/events?price=all&type=all&source=all 200 in 6ms (compile: 1723µs, render: 4ms)
+Returning cached future events
+ GET /api/events?price=all&type=all&source=all 200 in 8ms (compile: 2ms, render: 5ms)
+✓ Compiled in 209ms
+ GET / 200 in 84ms (compile: 10ms, render: 74ms)
+ POST /api/voice 200 in 2.5s (compile: 1601µs, render: 2.5s)
+ GET / 200 in 34ms (compile: 2ms, render: 32ms)
+Returning cached future events
+ GET /api/events?price=all&type=all&source=all 200 in 7ms (compile: 3ms, render: 5ms)
+Returning cached future events
+ GET /api/events?price=all&type=all&source=all 200 in 6ms (compile: 1742µs, render: 4ms)
+ POST /api/agent 200 in 19.0s (compile: 20ms, render: 19.0s)
+ POST /api/voice 200 in 2.7s (compile: 1628µs, render: 2.7s)
+Failed to make ASR API request: Error: API request failed with status 400: {"error":{"code":"1214","message":"transcriptions文件时长限制为0-30秒"}}
+    at async VoiceAgentService.transcribe (src/services/voice-agent.ts:102:24)
+    at async POST (src/app/api/voice/route.ts:107:31)
+  100 |       await this.initialize();
+  101 |       
+> 102 |       const response = await this.zai!.audio.asr.create({
+      |                        ^
+  103 |         file_base64: audioBase64,
+  104 |       });
+  105 |
+ASR Error: Error: API request failed with status 400: {"error":{"code":"1214","message":"transcriptions文件时长限制为0-30秒"}}
+    at async VoiceAgentService.transcribe (src/services/voice-agent.ts:102:24)
+    at async POST (src/app/api/voice/route.ts:107:31)
+  100 |       await this.initialize();
+  101 |       
+> 102 |       const response = await this.zai!.audio.asr.create({
+      |                        ^
+  103 |         file_base64: audioBase64,
+  104 |       });
+  105 |
+ POST /api/voice 200 in 687ms (compile: 1367µs, render: 685ms)
+ POST /api/voice 200 in 12.0s (compile: 2ms, render: 12.0s)
+ POST /api/voice 200 in 2.2s (compile: 2ms, render: 2.2s)
+ POST /api/voice 200 in 7.5s (compile: 3ms, render: 7.5s)
+ POST /api/voice 200 in 6.8s (compile: 2ms, render: 6.8s)
+Failed to make API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+AI Response Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+ POST /api/voice 200 in 2.2s (compile: 1751µs, render: 2.2s)
+ POST /api/voice 200 in 8.9s (compile: 2ms, render: 8.9s)
+✓ Compiled in 210ms
+ GET / 200 in 237ms (compile: 62ms, render: 175ms)
+ GET / 200 in 58ms (compile: 4ms, render: 54ms)
+✓ Compiled in 202ms
+Scraping Unstop for 2026-2027 events...
+Scraping Luma for 2026-2027 events...
+Scraping Meetup for 2026-2027 events...
+Searching for 2026-2027 student events...
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:338:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Error scraping student events: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:338:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeMeetup (src/services/event-scraper.ts:286:31)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Error scraping Meetup: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeMeetup (src/services/event-scraper.ts:286:31)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+ GET /api/events 200 in 8.7s (compile: 49ms, render: 8.7s)
+Returning cached 2026-2027 events
+ GET /api/events 200 in 6ms (compile: 1637µs, render: 4ms)
+ POST /api/voice 200 in 2.7s (compile: 1659µs, render: 2.7s)
+ POST /api/voice 200 in 8.7s (compile: 1805µs, render: 8.7s)
+ GET /api/market?action=indices 200 in 208ms (compile: 1987µs, render: 206ms)
+ GET /api/market?action=indices 200 in 31ms (compile: 1660µs, render: 29ms)
+ GET /api/market?action=quote&symbol=ICICIBANK.NS 200 in 51ms (compile: 1736µs, render: 49ms)
+ GET /api/market?action=indices 200 in 209ms (compile: 1867µs, render: 207ms)
+ GET /api/market?action=indices 200 in 71ms (compile: 2ms, render: 69ms)
+ GET /api/schemes? 200 in 8ms (compile: 3ms, render: 5ms)
+ GET /api/schemes? 200 in 6ms (compile: 2ms, render: 4ms)
+prisma:query SELECT 1
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`CoachingSession`.`id` FROM `main`.`CoachingSession` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Progress`.`id`, `main`.`Progress`.`userId`, `main`.`Progress`.`module`, `main`.`Progress`.`action`, `main`.`Progress`.`details`, `main`.`Progress`.`createdAt` FROM `main`.`Progress` WHERE 1=1 ORDER BY `main`.`Progress`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(`main`.`Progress`.`id`) AS `_count$id`, `main`.`Progress`.`module` FROM `main`.`Progress` WHERE 1=1 GROUP BY `main`.`Progress`.`module` LIMIT ? OFFSET ?
+ GET /api/progress 200 in 35ms (compile: 22ms, render: 13ms)
+prisma:query SELECT COUNT(*) AS `_count$_all` FROM (SELECT `main`.`CoachingSession`.`id` FROM `main`.`CoachingSession` WHERE 1=1 LIMIT ? OFFSET ?) AS `sub`
+prisma:query SELECT `main`.`Progress`.`id`, `main`.`Progress`.`userId`, `main`.`Progress`.`module`, `main`.`Progress`.`action`, `main`.`Progress`.`details`, `main`.`Progress`.`createdAt` FROM `main`.`Progress` WHERE 1=1 ORDER BY `main`.`Progress`.`createdAt` DESC LIMIT ? OFFSET ?
+prisma:query SELECT COUNT(`main`.`Progress`.`id`) AS `_count$id`, `main`.`Progress`.`module` FROM `main`.`Progress` WHERE 1=1 GROUP BY `main`.`Progress`.`module` LIMIT ? OFFSET ?
+ GET /api/progress 200 in 10ms (compile: 2ms, render: 8ms)
+Returning cached 2026-2027 events
+ GET /api/events?price=all&type=all&source=all 200 in 9ms (compile: 2ms, render: 7ms)
+Returning cached 2026-2027 events
+ GET /api/events?price=all&type=all&source=all 200 in 17ms (compile: 5ms, render: 12ms)
+ POST /api/agent 200 in 37.8s (compile: 1820µs, render: 37.8s)
+ POST /api/agent 200 in 28.9s (compile: 1946µs, render: 28.9s)
+Scraping Unstop for 2026-2027 events...
+Scraping Luma for 2026-2027 events...
+Scraping Meetup for 2026-2027 events...
+Searching for 2026-2027 student events...
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeLuma (src/services/event-scraper.ts:233:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Error scraping Luma: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeLuma (src/services/event-scraper.ts:233:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeUnstop (src/services/event-scraper.ts:180:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Error scraping Unstop: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeUnstop (src/services/event-scraper.ts:180:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Scraping Unstop for 2026-2027 events...
+Scraping Luma for 2026-2027 events...
+Scraping Meetup for 2026-2027 events...
+Searching for 2026-2027 student events...
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeUnstop (src/services/event-scraper.ts:180:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Error scraping Unstop: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeUnstop (src/services/event-scraper.ts:180:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Failed to invoke remote function: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:338:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+Error scraping student events: Error: Function invoke failed with status 429: {"error":"Too many requests, please try again later"}
+    at async EventScraper.searchWeb (src/services/event-scraper.ts:47:21)
+    at async EventScraper.scrapeStudentEvents (src/services/event-scraper.ts:338:30)
+    at async EventScraper.getAllEvents (src/services/event-scraper.ts:404:69)
+    at async GET (src/app/api/events/route.ts:49:23)
+  45 |   private async searchWeb(query: string, num: number = 15) {
+  46 |     await this.initialize();
+> 47 |     const results = await this.zai!.functions.invoke('web_search', {
+     |                     ^
+  48 |       query,
+  49 |       num,
+  50 |     });
+ GET /api/events?price=all&type=all&source=all 200 in 26.1s (compile: 2ms, render: 26.1s)
+ GET /api/events?price=all&type=all&source=all 200 in 14.4s (compile: 3ms, render: 14.4s)
+✓ Compiled in 698ms
+✓ Compiled in 218ms
+Failed to make API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+AI Response Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+Failed to make TTS API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.synthesize (src/services/voice-agent.ts:138:26)
+    at async POST (src/app/api/voice/route.ts:135:27)
+  136 |
+  137 |       for (const chunk of chunks) {
+> 138 |         const response = await this.zai!.audio.tts.create({
+      |                          ^
+  139 |           input: chunk,
+  140 |           voice: config.voice,
+  141 |           speed: speed,
+TTS Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.synthesize (src/services/voice-agent.ts:138:26)
+    at async POST (src/app/api/voice/route.ts:135:27)
+  136 |
+  137 |       for (const chunk of chunks) {
+> 138 |         const response = await this.zai!.audio.tts.create({
+      |                          ^
+  139 |           input: chunk,
+  140 |           voice: config.voice,
+  141 |           speed: speed,
+ POST /api/voice 200 in 858ms (compile: 6ms, render: 852ms)
+ POST /api/voice 200 in 8.8s (compile: 1365µs, render: 8.8s)
+Failed to make API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+AI Response Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+Failed to make TTS API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.synthesize (src/services/voice-agent.ts:138:26)
+    at async POST (src/app/api/voice/route.ts:135:27)
+  136 |
+  137 |       for (const chunk of chunks) {
+> 138 |         const response = await this.zai!.audio.tts.create({
+      |                          ^
+  139 |           input: chunk,
+  140 |           voice: config.voice,
+  141 |           speed: speed,
+TTS Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.synthesize (src/services/voice-agent.ts:138:26)
+    at async POST (src/app/api/voice/route.ts:135:27)
+  136 |
+  137 |       for (const chunk of chunks) {
+> 138 |         const response = await this.zai!.audio.tts.create({
+      |                          ^
+  139 |           input: chunk,
+  140 |           voice: config.voice,
+  141 |           speed: speed,
+ POST /api/voice 200 in 761ms (compile: 4ms, render: 757ms)
+ POST /api/voice 200 in 17.0s (compile: 1806µs, render: 17.0s)
+ POST /api/voice 200 in 18.6s (compile: 2ms, render: 18.6s)
+Fetching fresh events using scrape.do...
+Scraping: https://unstop.com/hackathons
+Scraping: https://lu.ma/discover?search=hackathon%202026
+Scraping: https://www.meetup.com/find/?keywords=tech&location=Hyderabad%2C+India&source=EVENTS
+Found 6 events from https://lu.ma/discover?search=hackathon%202026
+Scraping: https://lu.ma/discover?search=startup%20india
+Found 0 events from https://www.meetup.com/find/?keywords=tech&location=Hyderabad%2C+India&source=EVENTS
+Scraping: https://www.meetup.com/find/?keywords=startup&location=Hyderabad%2C+India&source=EVENTS
+Found 6 events from https://lu.ma/discover?search=startup%20india
+Scraping: https://lu.ma/discover?search=tech%20hyderabad
+Found 0 events from https://www.meetup.com/find/?keywords=startup&location=Hyderabad%2C+India&source=EVENTS
+Found 6 events from https://lu.ma/discover?search=tech%20hyderabad
+Found 0 events from https://unstop.com/hackathons
+Scraping: https://unstop.com/competitions
+Found 0 events from https://unstop.com/competitions
+Scraping: https://unstop.com/workshops
+Found 0 events from https://unstop.com/workshops
+ GET /api/events?refresh=true 200 in 55s (compile: 903ms, render: 54s)
+ GET / 200 in 230ms (compile: 51ms, render: 179ms)
+ GET / 200 in 57ms (compile: 2ms, render: 54ms)
+ POST /api/voice 200 in 2.6s (compile: 1763µs, render: 2.6s)
+✓ Compiled in 197ms
+✓ Compiled in 201ms
+ GET / 200 in 250ms (compile: 66ms, render: 185ms)
+✓ Compiled in 235ms
+Failed to make API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+AI Response Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+Failed to make API request: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+AI Response Error: Error: API request failed with status 429: {"error":"Too many requests, please try again later"}
+    at async VoiceAgentService.getAIResponse (src/services/voice-agent.ts:227:26)
+    at async POST (src/app/api/voice/route.ts:118:28)
+  225 |       ];
+  226 |
+> 227 |       const completion = await this.zai!.chat.completions.create({
+      |                          ^
+  228 |         messages,
+  229 |         thinking: { type: 'disabled' },
+  230 |       });
+ POST /api/voice 200 in 2.1s (compile: 1920µs, render: 2.1s)
+ POST /api/voice 200 in 2.4s (compile: 2ms, render: 2.4s)
+ GET / 200 in 196ms (compile: 47ms, render: 150ms)
+ POST /api/agent 200 in 32.5s (compile: 3ms, render: 32.5s)
+ GET /api/schemes? 200 in 7ms (compile: 3ms, render: 4ms)
+ GET /api/schemes? 200 in 6ms (compile: 2ms, render: 4ms)
+ GET /api/market?action=indices 200 in 218ms (compile: 4ms, render: 214ms)
+ GET /api/market?action=indices 200 in 70ms (compile: 1729µs, render: 68ms)
+ GET / 200 in 51ms (compile: 2ms, render: 49ms)
+ GET / 200 in 40ms (compile: 2ms, render: 38ms)
+✓ Compiled in 192ms
+ POST /api/agent 200 in 31.8s (compile: 30ms, render: 31.7s)
+ GET /api/market?action=indices 200 in 214ms (compile: 1891µs, render: 212ms)
+ GET /api/market?action=indices 200 in 35ms (compile: 1707µs, render: 33ms)
+ POST /api/agent 200 in 32.6s (compile: 1734µs, render: 32.6s)
+ GET / 200 in 229ms (compile: 46ms, render: 184ms)
+ GET / 200 in 41ms (compile: 2ms, render: 39ms)
+ GET / 200 in 54ms (compile: 5ms, render: 49ms)
+ GET / 200 in 49ms (compile: 2ms, render: 46ms)
+ POST /api/agent 200 in 26.8s (compile: 2ms, render: 26.8s)
