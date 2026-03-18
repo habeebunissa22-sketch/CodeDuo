@@ -1,4 +1,6 @@
-#!/home/z/my-project/mini-services/yahoo-finance-service/venv/bin/python3.12
+#!/bin/sh
+'''exec' "/home/habeeb-unissa/Downloads/Swecha Hack/mini-services/yahoo-finance-service/venv/bin/python3" "$0" "$@"
+' '''
 # -*- coding: utf-8 -*-
 import re
 import sys

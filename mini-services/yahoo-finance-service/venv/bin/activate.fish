@@ -33,7 +33,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV /home/z/my-project/mini-services/yahoo-finance-service/venv
+set -gx VIRTUAL_ENV '/home/habeeb-unissa/Downloads/Swecha Hack/mini-services/yahoo-finance-service/venv'
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/"bin $PATH
